@@ -1,9 +1,10 @@
 import { useContext } from "react";
 import "./App.css";
-import { ThemeContext } from "./context/ThemeProvider";
+import { ThemeContext, type TThemeContext } from "./context/ThemeProvider";
+import { MenuList, MenuItem } from "./context/Menu";
 
 function App() {
-  const { dark, setDark } = useContext(ThemeContext);
+  const { dark, setDark } = useContext(ThemeContext) as TThemeContext;
   return (
     <>
       <div
@@ -14,6 +15,9 @@ function App() {
         <button className="btn btn-primary" onClick={() => setDark(!dark)}>
           Toggle
         </button>
+        <MenuList>
+          <MenuItem></MenuItem>
+        </MenuList>
       </div>
     </>
   );

@@ -1,7 +1,7 @@
 /* eslint-disable react-refresh/only-export-components */
 import { createContext, useState, type Dispatch, type ReactNode } from "react";
 
-type TThemeContext = {
+export type TThemeContext = {
   dark: boolean;
   setDark: Dispatch<React.SetStateAction<boolean>>;
 };
