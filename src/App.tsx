@@ -1,6 +1,5 @@
 import { useContext } from "react";
 import "./App.css";
-// import UseRefExample from "./pages/UseRefExample";
 import { ThemeContext } from "./context/ThemeProvider";
 
 function App() {
@@ -15,7 +14,6 @@ function App() {
         <button className="btn btn-primary" onClick={() => setDark(!dark)}>
           Toggle
         </button>
-        {/* <UseRefExample /> */}
       </div>
     </>
   );
